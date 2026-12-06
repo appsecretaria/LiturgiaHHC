@@ -1316,6 +1316,20 @@
   },
   {
     "mes": 12,
+    "dia": 1,
+    "santos": [
+      "SAN ELOY, obispo"
+    ]
+  },
+  {
+    "mes": 12,
+    "dia": 2,
+    "santos": [
+      "SANTA BIBIANA, virgen y mártir"
+    ]
+  },
+  {
+    "mes": 12,
     "dia": 3,
     "santos": [
       "SAN FRANCISCO JAVIER, presbítero"
@@ -1325,21 +1339,44 @@
     "mes": 12,
     "dia": 4,
     "santos": [
-      "SAN JUAN DAMASCENO, presbítero y doctor de la Iglesia"
+      "SAN JUAN DAMASCENO, presbítero y doctor de la Iglesia",
+      "SANTA BÁRBARA, virgen y mártir"
+    ]
+  },
+  {
+    "mes": 12,
+    "dia": 5,
+    "santos": [
+      "SAN SABAS, abad"
+    ]
+  },
+  {
+    "mes": 12,
+    "dia": 6,
+    "santos": [
+      "SAN NICOLÁS DE BARI, obispo"
+    ]
+  },
+  {
+    "mes": 12,
+    "dia": 7,
+    "santos": [
+      "SAN AMBROSIO, obispo y doctor de la Iglesia"
     ]
   },
   {
     "mes": 12,
     "dia": 8,
     "santos": [
-      "INMACULADA CONCEPCIÓN DE LA"
+      "INMACULADA CONCEPCIÓN DE LA BIENAVENTURADA VIRGEN MARÍA"
     ]
   },
   {
     "mes": 12,
     "dia": 9,
     "santos": [
-      "SAN JUAN DIEGO CUAUHTLATOATZIN"
+      "SAN JUAN DIEGO CUAUHTLATOATZIN",
+      "SANTA LEOCADIA, virgen y mártir"
     ]
   },
   {
@@ -1347,14 +1384,16 @@
     "dia": 10,
     "santos": [
       "BIENAVENTURADA VIRGEN MARÍA DE LORETO",
-      "SANTA EULALIA DE MÉRIDA, virgen y mártir"
+      "SANTA EULALIA DE MÉRIDA, virgen y mártir",
+      "BEATO MARCO ANTONIO DURANDO, presbítero y fundador"
     ]
   },
   {
     "mes": 12,
     "dia": 11,
     "santos": [
-      "SAN DÁMASO I, papa"
+      "SAN DÁMASO I, papa",
+      "SANTA MARAVILLAS DE JESÚS, virgen"
     ]
   },
   {
@@ -1366,9 +1405,58 @@
   },
   {
     "mes": 12,
+    "dia": 13,
+    "santos": [
+      "SANTA LUCÍA, virgen y mártir"
+    ]
+  },
+  {
+    "mes": 12,
     "dia": 14,
     "santos": [
       "SAN JUAN DE LA CRUZ, presbítero y doctor de la Iglesia"
+    ]
+  },
+  {
+    "mes": 12,
+    "dia": 15,
+    "santos": [
+      "SAN VALERIANO, obispo"
+    ]
+  },
+  {
+    "mes": 12,
+    "dia": 16,
+    "santos": [
+      "SANTA ALBINA, virgen y mártir"
+    ]
+  },
+  {
+    "mes": 12,
+    "dia": 17,
+    "santos": [
+      "SAN LÁZARO"
+    ]
+  },
+  {
+    "mes": 12,
+    "dia": 18,
+    "santos": [
+      "NUESTRA SEÑORA DE LA ESPERANZA"
+    ]
+  },
+  {
+    "mes": 12,
+    "dia": 19,
+    "santos": [
+      "SAN DARÍO, mártir"
+    ]
+  },
+  {
+    "mes": 12,
+    "dia": 20,
+    "santos": [
+      "SANTO DOMINGO DE SILOS, abad"
     ]
   },
   {
@@ -1380,6 +1468,13 @@
   },
   {
     "mes": 12,
+    "dia": 22,
+    "santos": [
+      "SANTA FRANCISCA JAVIER CABRINI, virgen y fundadora"
+    ]
+  },
+  {
+    "mes": 12,
     "dia": 23,
     "santos": [
       "SAN JUAN DE KETY, presbítero"
@@ -1387,9 +1482,30 @@
   },
   {
     "mes": 12,
+    "dia": 24,
+    "santos": [
+      "SAN DELFÍN, obispo"
+    ]
+  },
+  {
+    "mes": 12,
+    "dia": 25,
+    "santos": [
+      "NATIVIDAD DEL SEÑOR"
+    ]
+  },
+  {
+    "mes": 12,
     "dia": 26,
     "santos": [
       "SAN ESTEBAN, protomártir"
+    ]
+  },
+  {
+    "mes": 12,
+    "dia": 27,
+    "santos": [
+      "SAN JUAN, apóstol y evangelista"
     ]
   },
   {
@@ -1404,6 +1520,14 @@
     "dia": 29,
     "santos": [
       "SANTO TOMÁS BECKET, obispo y mártir"
+    ]
+  },
+  {
+    "mes": 12,
+    "dia": 30,
+    "santos": [
+      "SAN SABINO, obispo y mártir",
+      "SAN FÉLIX I, papa"
     ]
   },
   {
