@@ -23,6 +23,21 @@
   },
   {
     "mes": 1,
+    "dia": 4,
+    "santos": [
+      "SANTA ISABEL ANA SETON, fundadora"
+    ]
+  },
+  {
+    "mes": 1,
+    "dia": 5,
+    "santos": [
+      "SANTA EMILIANA, virgen",
+      "SANTA AMELIA, mártir"
+    ]
+  },
+  {
+    "mes": 1,
     "dia": 6,
     "santos": [
       "EPIFANÍA DEL SEÑOR"
@@ -32,7 +47,15 @@
     "mes": 1,
     "dia": 7,
     "santos": [
+      "BEATA LINDALVA JUSTO DE OLIVEIRA, virgen y mártir",
       "SAN RAIMUNDO DE PEÑAFORT, presbítero"
+    ]
+  },
+  {
+    "mes": 1,
+    "dia": 8,
+    "santos": [
+      "SAN SEVERINO, abad"
     ]
   },
   {
@@ -44,6 +67,27 @@
   },
   {
     "mes": 1,
+    "dia": 10,
+    "santos": [
+      "SAN GUILLERMO, obispo"
+    ]
+  },
+  {
+    "mes": 1,
+    "dia": 11,
+    "santos": [
+      "SAN ANASTASIO, monje"
+    ]
+  },
+  {
+    "mes": 1,
+    "dia": 12,
+    "santos": [
+      "SAN VITORIÁN, abad"
+    ]
+  },
+  {
+    "mes": 1,
     "dia": 13,
     "santos": [
       "SAN HILARIO, obispo y doctor de la Iglesia"
@@ -51,9 +95,45 @@
   },
   {
     "mes": 1,
+    "dia": 14,
+    "santos": [
+      "SAN JUAN DE RIBERA, obispo"
+    ]
+  },
+  {
+    "mes": 1,
+    "dia": 15,
+    "santos": [
+      "SAN PABLO, ermitaño"
+    ]
+  },
+  {
+    "mes": 1,
+    "dia": 16,
+    "santos": [
+      "SAN MARCELO I, papa y mártir"
+    ]
+  },
+  {
+    "mes": 1,
     "dia": 17,
     "santos": [
       "SAN ANTONIO, abad"
+    ]
+  },
+  {
+    "mes": 1,
+    "dia": 18,
+    "santos": [
+      "SANTA MARGARITA DE HUNGRÍA, virgen"
+    ]
+  },
+  {
+    "mes": 1,
+    "dia": 19,
+    "santos": [
+      "BEATO MARCELO SPÍNOLA, obispo",
+      "SAN MARIO, mártir"
     ]
   },
   {
@@ -88,6 +168,20 @@
   },
   {
     "mes": 1,
+    "dia": 24,
+    "santos": [
+      "SAN FRANCISCO DE SALES, obispo y doctor de la Iglesia"
+    ]
+  },
+  {
+    "mes": 1,
+    "dia": 25,
+    "santos": [
+      "CONVERSIÓN DE SAN PABLO, apóstol"
+    ]
+  },
+  {
+    "mes": 1,
     "dia": 26,
     "santos": [
       "SANTOS TIMOTEO y TITO, obispos"
@@ -109,9 +203,23 @@
   },
   {
     "mes": 1,
+    "dia": 29,
+    "santos": [
+      "SAN VALERO, obispo"
+    ]
+  },
+  {
+    "mes": 1,
+    "dia": 30,
+    "santos": [
+      "SAN LESMES, abad"
+    ]
+  },
+  {
+    "mes": 1,
     "dia": 31,
     "santos": [
-      "SAN JUAN BOSCO, presbítero"
+      "SAN JUAN BOSCO, presbítero y fundador"
     ]
   },
   {
